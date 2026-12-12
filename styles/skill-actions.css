@@ -1,0 +1,174 @@
+/* ------------------------------------------------------------------ */
+/*  Character sheet: Skill Actions section                            */
+/*  Colours and header chrome are inherited from the PF2e/SF2e sheet. */
+/* ------------------------------------------------------------------ */
+
+.sheet.character .s187sa-header .s187sa-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15em;
+  color: inherit;
+  cursor: pointer;
+  /* The sheet shrinks links inside headers (they are normally controls); this one is the title. */
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.sheet.character .s187sa-header .s187sa-toggle > i {
+  transition: transform 0.15s ease;
+}
+
+.sheet.character .s187sa-header.collapsed .s187sa-toggle > i {
+  transform: rotate(-90deg);
+}
+
+.sheet.character .s187sa-header .s187sa-count {
+  margin-left: 0.25em;
+  font-weight: normal;
+  opacity: 0.75;
+}
+
+.sheet.character .s187sa-list[hidden] {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Settings dialog                                                   */
+/* ------------------------------------------------------------------ */
+
+.s187sa-config .window-content {
+  gap: 0.5rem;
+}
+
+.s187sa-config .s187sa-config-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.s187sa-config .s187sa-config-body > .hint {
+  margin: 0;
+}
+
+.s187sa-config .s187sa-toolbar {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.s187sa-config .s187sa-toolbar button {
+  flex: 1;
+}
+
+.s187sa-config .s187sa-groups {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.s187sa-config fieldset {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.1rem 0.75rem;
+  margin: 0;
+  padding: 0.4rem 0.6rem 0.5rem;
+  border-color: var(--s187-border, var(--color-border, currentColor));
+}
+
+.s187sa-config fieldset > legend {
+  padding: 0 0.4rem;
+  font-weight: bold;
+}
+
+.s187sa-config fieldset > legend a {
+  color: var(--s187-accent, inherit);
+  cursor: pointer;
+}
+
+.s187sa-config .s187sa-entry {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 1.9rem;
+  padding: 0.1rem 0.25rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.s187sa-config .s187sa-entry:only-of-type {
+  grid-column: 1 / -1;
+}
+
+.s187sa-config .s187sa-entry:hover {
+  background: var(--s187-bg-hover, rgba(128, 128, 128, 0.15));
+}
+
+.s187sa-config .s187sa-entry input[type="checkbox"] {
+  flex: none;
+  margin: 0;
+}
+
+.s187sa-config .s187sa-entry img {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border: none;
+  border-radius: 3px;
+  object-fit: cover;
+}
+
+.s187sa-config .s187sa-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.s187sa-config .s187sa-tags {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.s187sa-config .s187sa-trait {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.s187sa-config .s187sa-tag {
+  padding: 0 0.35rem;
+  border: 1px solid var(--s187-border, rgba(128, 128, 128, 0.5));
+  border-radius: 999px;
+  font-size: 0.7rem;
+  line-height: 1.35;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+/* Rows in the "Several Skills" group carry a skill list, so give them the full width. */
+.s187sa-config fieldset[data-group="shared"] {
+  grid-template-columns: 1fr;
+}
+
+.s187sa-config fieldset[data-group="shared"] .s187sa-name {
+  flex: none;
+}
+
+.s187sa-config fieldset[data-group="shared"] .s187sa-tags {
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.s187sa-config fieldset[data-group="shared"] .s187sa-tag {
+  border-radius: 8px;
+  white-space: normal;
+}

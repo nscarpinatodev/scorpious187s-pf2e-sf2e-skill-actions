@@ -1,0 +1,33 @@
+<section class="s187sa-config-body">
+    <p class="hint">{{localize "S187SA.Config.Intro"}}</p>
+
+    {{#if empty}}
+        <p class="notification warning">{{localize "S187SA.Notify.NoCompendium"}}</p>
+    {{else}}
+        <div class="s187sa-toolbar">
+            <button type="button" data-action="checkAll"><i class="fa-solid fa-check-double"></i> {{localize "S187SA.Config.All"}}</button>
+            <button type="button" data-action="checkNone"><i class="fa-regular fa-square"></i> {{localize "S187SA.Config.None"}}</button>
+            <button type="button" data-action="checkDefaults"><i class="fa-solid fa-rotate-left"></i> {{localize "S187SA.Config.Defaults"}}</button>
+        </div>
+
+        <div class="s187sa-groups">
+            {{#each groups as |group|}}
+                <fieldset data-group="{{group.id}}">
+                    <legend>
+                        <a data-action="toggleGroup" data-tooltip="S187SA.Config.ToggleGroup">{{group.label}}</a>
+                    </legend>
+                    {{#each group.entries as |entry|}}
+                        <label class="s187sa-entry">
+                            <input type="checkbox" data-slug="{{entry.slug}}" data-default="{{entry.default}}" {{checked entry.checked}} />
+                            <img src="{{entry.img}}" alt="" loading="lazy" />
+                            <span class="s187sa-name" title="{{entry.name}}">{{entry.name}}</span>
+                            <span class="s187sa-tags">
+                                {{#each entry.tags as |tag|}}{{#if tag.icon}}<i class="fa-solid {{tag.icon}} s187sa-trait" data-tooltip="{{tag.label}}"></i>{{else}}<span class="s187sa-tag">{{tag.label}}</span>{{/if}}{{/each}}
+                            </span>
+                        </label>
+                    {{/each}}
+                </fieldset>
+            {{/each}}
+        </div>
+    {{/if}}
+</section>

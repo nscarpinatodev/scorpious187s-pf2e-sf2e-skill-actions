@@ -1,0 +1,63 @@
+{
+  "S187SA": {
+    "SkillActions": "Skill Actions",
+    "Sheet": {
+      "Update": "Update",
+      "AddTooltip": "Add every skill action this character can use and does not have yet. Run it again after training a new skill.",
+      "RemoveTooltip": "Remove the skill actions that were added automatically",
+      "ToggleTooltip": "Show or hide skill actions"
+    },
+    "Item": {
+      "ShowInSection": "Show in Skill Actions",
+      "ShowInSectionHint": "List this action under the Skill Actions header on the character sheet instead of with the character's other actions."
+    },
+    "Remove": {
+      "Title": "Remove Skill Actions",
+      "Content": "Remove the {count} automatically added skill action(s) from <strong>{name}</strong>? Actions you created yourself are kept."
+    },
+    "Notify": {
+      "Added": "Added {count} skill action(s) to {name}.",
+      "UpToDate": "{name} already has every skill action they can use.",
+      "Removed": "Removed {count} skill action(s) from {name}.",
+      "NothingToRemove": "{name} has no automatically added skill actions.",
+      "CharactersOnly": "Skill actions can only be added to player characters.",
+      "NotOwner": "You do not have permission to change {name}.",
+      "NoCompendium": "The system's Actions compendium could not be found, so there are no skill actions to add.",
+      "Saved": "Skill action choices saved."
+    },
+    "Settings": {
+      "Configure": {
+        "Name": "Choose Skill Actions",
+        "Label": "Choose Actions",
+        "Hint": "Pick which skill actions, exploration activities and downtime activities are handed out when you add skill actions to a character."
+      },
+      "SeparateSection": {
+        "Name": "Separate Skill Actions section",
+        "Hint": "Group skill actions under their own collapsible header on the Encounter, Exploration and Downtime action lists, so they stay out of the way of a character's own abilities."
+      }
+    },
+    "Config": {
+      "Title": "Choose Skill Actions",
+      "Intro": "Ticked actions are added to a character when you press Skill Actions on their Proficiencies tab. Actions marked Trained are only added once the character is trained in a matching skill.",
+      "All": "All",
+      "None": "None",
+      "Defaults": "Defaults",
+      "Save": "Save Choices",
+      "ToggleGroup": "Tick or clear this whole group",
+      "Trained": "Trained",
+      "Lore": "Lore",
+      "Group": {
+        "Shared": "Several Skills",
+        "General": "Exploration & Downtime Activities"
+      },
+      "Requires": {
+        "spellcasting": "Spellcasters",
+        "focus": "Focus pool"
+      },
+      "Trait": {
+        "exploration": "Exploration",
+        "downtime": "Downtime"
+      }
+    }
+  }
+}
